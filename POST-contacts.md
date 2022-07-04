@@ -24,8 +24,8 @@ None.
 | phone | string | Preferred phone number |
 | job | string | Occupation |
 | notes | string | Notes on the contact |
-| tags | tags | An array of tags which are used to filter and group this contact |
-| votingRecord | tags | An array of tags used to record voting history |
+| tags | array of strings | An array of tags which are used to filter and group this contact |
+| votingRecord | array of strings | An array of tags used to record voting history |
 | voterId | string | The voter ID of the contact |
 
 Example:
