@@ -1,6 +1,6 @@
 `PUT /contacts/:id`
 
-This endpoint allows a new contact to be created.
+This endpoint will update the specified contact with new information.
 
 ## Query parameters
 
@@ -58,7 +58,7 @@ Example:
 
 ```json
 {
-  "message": "Contact successfully created.",
+  "message": "Contact successfully updated.",
   "contact": {
     "id": 1,
     "firstName": "John H.",
