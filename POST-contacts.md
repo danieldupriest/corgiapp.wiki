@@ -12,7 +12,7 @@ None.
 | ---- | ---- | ----------- |
 | firstName | string | First name or names |
 | lastName | string | Last name |
-| dateOfBirth | date | Birth date in YYYY-MM-DD format |
+| dateOfBirth | string | Birth date in YYYY-MM-DD format |
 | addressNumber | string | Street number of the address |
 | streetAddress | string | Street name |
 | city | string | City name |
