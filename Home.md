@@ -2,3 +2,4 @@ Welcome to the CORGI App wiki! These pages will include development documentatio
 
 
 * [CORGI API v1.0](corgi-api-v1.0)
+* [Database schema](database-schema)
