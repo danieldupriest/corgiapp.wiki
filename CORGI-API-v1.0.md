@@ -1,8 +1,6 @@
 This is an overview of API endpoints made available by the CORGI back end server.
 
-## Endpoints
-
-### Contacts
+## Contacts
 
 This provides manual methods for creating, editing and deleting contacts within the CORGI application.
 
@@ -14,7 +12,7 @@ This provides manual methods for creating, editing and deleting contacts within 
 | [POST /contacts](POST-contacts) | Create a new contact |
 | [PUT /contacts](PUT-contacts) | Update a contact's information |
 
-### Imports
+## Imports
 
 This allows import of contacts from a CSV file. Importing is a multi-step process, where as many contacts as possible are imported automatically, but some may require manual intervention when conflicts are detected.
 
