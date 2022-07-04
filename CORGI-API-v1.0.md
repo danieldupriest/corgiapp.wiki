@@ -12,6 +12,7 @@ This provides manual methods for creating, editing and deleting contacts within 
 | [GET /contacts](GET-contacts) | Get a list of all contacts |
 | [GET /contacts/:id](GET-contact) | Retrieve the specified contact |
 | [POST /contacts](POST-contacts) | Create a new contact |
+| [PUT /contacts](PUT-contacts) | Update a contact's information |
 
 ### Imports
 
